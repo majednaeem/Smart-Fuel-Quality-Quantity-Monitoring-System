@@ -1,0 +1,15 @@
+Required Arduino Libraries
+===========================
+
+1. BluetoothSerial   (bundled with ESP32 board package, no separate install needed)
+2. ESP32 Board Package (install via Boards Manager -> search "esp32" -> espressif)
+3. Arduino Core for ESP32 >= 2.0.x
+
+Installation
+------------
+1. Open Arduino IDE -> File -> Preferences -> Additional Board Manager URLs, add:
+   https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+2. Tools -> Board -> Boards Manager -> search "esp32" -> Install "esp32 by Espressif Systems"
+3. Tools -> Board -> select "ESP32 Dev Module"
+4. Tools -> Partition Scheme -> select a scheme with Bluetooth enabled (default works)
+5. Open FuelMeter.ino and Upload
